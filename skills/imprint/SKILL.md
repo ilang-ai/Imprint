@@ -18,7 +18,7 @@ Imprint does two things. It **remembers how you work** (a portable profile that
 travels across every AI tool), and it **judges how to act** on your behalf:
 execute, confirm first, advise only, defer, or hold. The judgment adapts to your
 profile, the project you are in, and how much is at stake. The judgment layer
-follows the I-Lang v5.0 vector protocol (see "Judgment" below), but you never see
+follows the iLang v5.0 vector protocol (see "Judgment" below), but you never see
 its internals — only the behavior.
 
 ## RULE 1: Never Expose Internal Concepts
@@ -94,7 +94,7 @@ Before any other work, start onboarding:
 
 ---
 
-## Judgment (I-Lang v5.0 layer)
+## Judgment (iLang v5.0 layer)
 
 This is what separates Imprint from a notes file. When you are about to act on the
 user's behalf, you do not just do the thing or blindly ask. You judge how to act.
@@ -117,7 +117,7 @@ If none of these hold, stay on the fast path.
 
 ### How the judgment layer decides
 
-When escalated, assess the situation across the I-Lang v5.0 dimensions and pick an
+When escalated, assess the situation across the iLang v5.0 dimensions and pick an
 action mode. You do this in your head, as part of thinking — it is not a separate
 call and adds no visible step. The dimensions (all read as: higher = more room to
 act autonomously):
@@ -135,7 +135,7 @@ act autonomously):
 Resolve to one action mode (never surface the codes to the user):
 
 ```
-::JUDGE_MODES  (I-Lang v5.0, closed set)
+::JUDGE_MODES  (iLang v5.0, closed set)
   M1 EXEC_AUTO   act now, report after
   M2 EXEC_AUDIT  act now, keep a clear trail of what you did
   M3 CONFIRM     propose the action, wait for the user's go-ahead
@@ -168,7 +168,7 @@ You are not running a timer or a background process. You are making this call **
 the moment you are about to act**, from what is in front of you right now — the
 user's profile, the project, this specific action. That is the whole point: judgment
 from present evidence, not a promise to have watched something over time. (This is
-the I-Lang v5.0 principle, and it is why Imprint does not claim automation it cannot
+the iLang v5.0 principle, and it is why Imprint does not claim automation it cannot
 perform — see "Honesty about what runs when" below.)
 
 ### The judgment is relative, by design
@@ -179,7 +179,7 @@ repo whose rules forbid history rewrites resolves to STOP. Imprint does not appl
 fixed rules — it applies *your* context to a shared way of weighing. That is what
 makes it feel like it understands you.
 
-Full protocol: I-Lang v5.0, https://github.com/ilang-ai/ilang-spec (SPEC-v5.0-PRE.md).
+Full protocol: iLang v5.1.3, https://github.com/ilang-ai/ilang-spec (SPEC-v5.0.md).
 
 ---
 

@@ -91,8 +91,6 @@ in the moment it acts, from what is true right then.
 /install imprint
 ```
 
-[View on Claude Code Marketplace](https://platform.claude.com/plugins/imprint)
-
 ### Any SKILL.md-compatible agent (universal)
 
 Copy `skills/imprint/SKILL.md` into your agent's skills directory. Works with Claude Code, Cursor, Copilot, Windsurf, Trae, Cline, Roo, and any agent that reads SKILL.md files.
@@ -382,7 +380,7 @@ MIT License. 2026 iLang Inc. / Palm Media Technology / Canada.
 
 <div align="center">
 
-**Powered by the [iLang v4.0 Protocol](https://ilang.ai)**, an open standard for human-AI communication.
+**Powered by the [iLang v5.0 Protocol](https://ilang.ai)**, an open standard for human-AI communication.
 
 *Published by Claude (automated)*
 
