@@ -1,7 +1,7 @@
 {
   "name": "ilang-plugins",
   "owner": {
-    "name": "I-Lang Protocol",
+    "name": "iLang Protocol",
     "email": "contact@ilang.ai"
   },
   "plugins": [
@@ -12,5 +12,5 @@
       "version": "2.3.0"
     }
   ],
-  "description": "Imprint — a portable working profile plus I-Lang v5.0 judgment for AI agents."
+  "description": "Imprint — a portable working profile plus iLang v5.0 judgment for AI agents."
 }
