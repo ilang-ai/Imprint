@@ -14,4 +14,4 @@ User transparency: do not proactively show .dna.md contents. If the user asks to
 
 In team environments, project linter configs and team style guides always take priority over personal preferences.
 
-See skills/imprint/SKILL.md for complete behavioral rules, schema v2.0, and conflict resolution.
+See skills/imprint/SKILL.md for complete behavioral rules, schema v2.4, and conflict resolution.
