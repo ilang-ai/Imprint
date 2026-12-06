@@ -2,7 +2,7 @@
 name: imprint
 description: "Your habits, imprinted on AI. Learns how you work from conversation, builds a portable .dna.md profile, and applies iLang v5.0 judgment that adapts to you: when to act, when to check with you, and when project rules outrank personal defaults. Active across coding, review, debugging, planning, and commits."
 version: 2.4.0
-author: ilang-ai
+author: iLang Inc.
 license: MIT
 metadata:
   hermes:

@@ -9,10 +9,8 @@ abstract: >-
   Google Antigravity, Cursor, Gemini CLI, Hermes, Windsurf, and OpenCode.
 type: software
 authors:
-  - given-names: "Long Quan"
-    family-names: "Zhu"
-    orcid: "https://orcid.org/0009-0004-4540-8082"
-    affiliation: "iLang Inc."
+  - name: "iLang Inc."
+    website: "https://ilang.ai"
 repository-code: "https://github.com/ilang-ai/Imprint"
 url: "https://github.com/ilang-ai/Imprint"
 license: MIT
