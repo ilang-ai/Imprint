@@ -17,5 +17,6 @@
     "code-review",
     "portable",
     "ilang"
-  ]
+  ],
+  "icon": ".claude-plugin/icon.png"
 }
