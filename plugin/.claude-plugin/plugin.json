@@ -18,5 +18,9 @@
     "portable",
     "ilang"
   ],
-  "icon": ".claude-plugin/icon.png"
+  "icon": ".claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://ilang.ai/privacy/",
+  "termsOfServiceUrl": "https://ilang.ai/terms/",
+  "supportUrl": "https://github.com/ilang-ai/Imprint/issues",
+  "documentationUrl": "https://github.com/ilang-ai/Imprint#readme"
 }
