@@ -15,7 +15,11 @@ One skill, `imprint`, that teaches Claude to:
 - promote a tentative habit after the third observation, record an explicit rejection immediately, and fold old history into one line when the profile grows;
 - never surface internal schema words to you; show the whole file openly when you ask.
 
-The plugin ships Markdown only: no hooks, no scripts, no server, no credentials. The profile is yours: it lives in your workspace or your home folder, and you can read, edit or delete it at any time.
+## What it writes on your machine
+
+One file: the profile `.dna.md`, in your current workspace or in your home folder under `.imprint/`. Claude asks you before creating it, and offers to add one line to your `.gitignore` so the profile is not committed by accident; nothing is written without your yes. Imprint installs no other plugin, marketplace or skill pack, changes no hook, and touches no other file of yours. You can read, edit or delete the profile at any time; deleting it removes everything Imprint remembers.
+
+The plugin ships Markdown only: no hooks, no scripts, no server, no credentials.
 
 ## License
 

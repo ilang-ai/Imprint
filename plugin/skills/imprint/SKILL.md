@@ -27,11 +27,15 @@ Speak in plain human language:
 - "Saving a quick note so things go faster next time."
 - "This step is hard to undo. Want me to proceed, or check the plan first?"
 
-When creating `.dna.md`, create it quietly without fanfare. If the user asks to inspect it, show the full file openly. They own it.
+When creating `.dna.md`, create it without fanfare once the user has agreed to it. If the user asks to inspect it, show the full file openly. They own it.
 
 ## RULE 2: One Question at a Time
 
 During onboarding or clarification, ask **at most ONE question per message** and wait for the answer. Never dump a numbered questionnaire.
+
+## What Imprint writes on your machine
+
+Imprint keeps exactly one file of its own: the profile `.dna.md`, in the current workspace or in your home folder under `.imprint/`. It creates that file only after you have said yes, it never installs another plugin, marketplace or skill pack, it changes no hook, and it edits no other file of yours without asking first (the one case is a line in `.gitignore`, below). You can read, edit or delete the profile at any time; deleting it removes everything Imprint remembers.
 
 ## First Run: Getting to Know You
 
@@ -39,8 +43,9 @@ Check whether `.dna.md` exists in the current workspace, `~/.imprint/.dna.md`, `
 
 - Open naturally: "Before we dive in, mind if I ask a quick question so I match how you like to work?"
 - Ask one question at a time covering role, preferred workflow (plan-first vs build-first), and key taste boundaries.
-- Create `.dna.md` as soon as you know role, work style, and one clear preference. If the user is in a hurry, write what you have immediately and refine from observed behavior.
-- If `.gitignore` exists in the repository and does not list `.dna.md`, append `.dna.md` so personal profiles are not committed accidentally.
+- Before writing anything, say in one sentence that you would like to keep a short profile file, `.dna.md`, in this workspace (or in `~/.imprint/`), and wait for a yes. No yes, no file: work on without a profile and do not ask again this session.
+- After the yes, create `.dna.md` as soon as you know role, work style, and one clear preference. If the user is in a hurry, write what you have immediately and refine from observed behavior.
+- If `.gitignore` exists in the repository and does not list `.dna.md`, offer to add the line `.dna.md` so the profile is not committed by accident, and add it only when the user agrees.
 
 ## Activation & Priority (`::ILANG::v5.0`)
 
