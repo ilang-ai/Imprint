@@ -1,0 +1,21 @@
+{
+  "name": "imprint",
+  "version": "2.4.0",
+  "description": "Your habits, imprinted on AI, plus judgment that adapts to you: when to act, when to check first, when the project rules win. A portable working profile under 500 tokens that travels across every agent. Powered by iLang v5.0. Markdown only: no hooks, no scripts, no credentials.",
+  "author": {
+    "name": "iLang Inc.",
+    "url": "https://ilang.ai"
+  },
+  "homepage": "https://github.com/ilang-ai/Imprint",
+  "repository": "https://github.com/ilang-ai/Imprint",
+  "license": "MIT",
+  "keywords": [
+    "productivity",
+    "profile",
+    "preferences",
+    "judgment",
+    "code-review",
+    "portable",
+    "ilang"
+  ]
+}
