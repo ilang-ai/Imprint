@@ -8,7 +8,7 @@ Imprint learns how you work from conversation and keeps it in one compact `.dna.
 
 One skill, `imprint`, that teaches Claude to:
 
-- get to know you with one question at a time on the first run, and write the profile quietly;
+- get to know you with one question at a time on the first run, and write the profile once you have said yes;
 - read the profile before non-trivial work and shape output density, planning cadence, debugging order and git style to it;
 - take the fast path on ordinary reversible work, and escalate irreversible, conflicting or high-consequence actions through the judgment cascade: execute, confirm, ask one question, defer, decline with an alternative, or stop;
 - resolve conflicts in a fixed order: your explicit instruction now, then task constraints, then the repository's linters and standards, then confirmed habits, then tentative ones;
